@@ -1,0 +1,19 @@
+# The recruiter's raw footage and script, the reference video, renders and working files
+raw/
+ref/
+renders/
+work/*
+!work/plane_track2.json
+
+# Stock clips and music: their licences allow use in the film, not re-sharing the files (IDs in notes/CREDITS.md)
+assets/stock/
+assets/music/
+
+# Local agent state
+.handover/
+CLAUDE.md
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
+notes/loop-state.md
